@@ -1,0 +1,17 @@
+[
+  {
+    "path": "C:\\Users\\ghks3\\IdeaProjects\\dognose_recognition_management_service\\crop_dognose_yoloV5\\runs\\detect\\exp3\\crops\\dog_nose\\test.jpg"
+  },
+  {
+    "path": "C:\\Users\\ghks3\\IdeaProjects\\dognose_recognition_management_service\\crop_dognose_yoloV5\\runs\\detect\\exp4\\crops\\dog_nose\\test.jpg"
+  },
+  {
+    "path": "C:\\Users\\ghks3\\IdeaProjects\\dognose_recognition_management_service\\crop_dognose_yoloV5\\runs\\detect\\exp5\\crops\\dog_nose\\dog1_a.jpg"
+  },
+  {
+    "path": "C:\\Users\\ghks3\\IdeaProjects\\dognose_recognition_management_service\\crop_dognose_yoloV5\\runs\\detect\\exp6\\crops\\dog_nose\\dog1_b.jpg"
+  },
+  {
+    "path": "C:\\Users\\ghks3\\IdeaProjects\\dognose_recognition_management_service\\crop_dognose_yoloV5\\runs\\detect\\exp7\\crops\\dog_nose\\dog2_a.jpg"
+  }
+]
